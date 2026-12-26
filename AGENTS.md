@@ -19,7 +19,7 @@
 ## NSH 知识
 
 - 以本机 `nsh -V` 版本为准，不混用其他版本写法。
-- 先读本地已装 skill `nsh`（用法、组件、编码指南、示例）与 `nsh-design-guides`（设计规范），位于 `C:\Users\dw\.qoder-cn\skills\`；未装时运行 `npx skills add longbridge/nsh`。
+- 先读已装 skill `nsh`（用法、组件、编码指南、示例）与 `nsh-design-guides`（设计规范）；未装时运行 `npx skills add longbridge/nsh`。
 - 命令用法看 `nsh --help` 与 `nsh <cmd> --help`；概念与架构看 https://nsh.dev/docs 与仓库 `website/docs/`、`examples/`。
 
 ## 回答规范
